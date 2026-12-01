@@ -400,6 +400,37 @@
             margin-bottom: 15px;
         }
 
+        .certificate-photo {
+            display: block;
+            width: 100%;
+            padding: 0;
+            margin-bottom: 18px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+            background: none;
+            cursor: zoom-in;
+        }
+
+        .certificate-photo img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1284 / 908;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .certificate-photo:hover img,
+        .certificate-photo:focus-visible img {
+            transform: scale(1.03);
+        }
+
+        .certificate-card button.btn {
+            border: none;
+            cursor: pointer;
+            font: inherit;
+        }
+
         /* QUALITIES */
 
         .qualities {
@@ -919,31 +950,37 @@
 
         <div class="projects">
 
-            <div class="certificate-card">
+            <div class="certificate-card certificate-card--photo">
 
-                <div class="certificate-icon">
-                    🏆
-                </div>
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/certificat-contribution.jpg"
+                        data-caption="Certificat de contribution exceptionnelle – Enactus FSJES Ain Chock">
+                    <img src="images/certificat-contribution.jpg"
+                         alt="Certificat de contribution exceptionnelle décerné à Imane Omasri par Enactus FSJES Ain Chock"
+                         loading="lazy">
+                </button>
 
                 <p class="project-tag">
-                    ENACTUS
+                    ENACTUS FSJES AIN CHOCK
                 </p>
 
                 <h3>
-                    Certificat de participation
+                    Certificat de contribution exceptionnelle
                 </h3>
 
                 <p>
-                    Ajouter ici le titre exact
-                    de ton certificat et les informations
-                    relatives à ta participation.
+                    Décerné pour ma participation active lors des sorties
+                    terrain et ma contribution à l'élaboration du projet
+                    et du pitch.
                 </p>
 
-                <a href="certificat1.pdf"
-                   class="btn"
-                   target="_blank">
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/certificat-contribution.jpg"
+                        data-caption="Certificat de contribution exceptionnelle – Enactus FSJES Ain Chock">
                     Consulter le certificat
-                </a>
+                </button>
 
             </div>
 
