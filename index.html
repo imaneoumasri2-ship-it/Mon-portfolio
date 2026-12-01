@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+    content="Portfolio professionnel : marketing, communication digitale, projets et compétences.">
+
+    <title>Mon Portfolio | Marketing & Digital</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --navy: #172b4d;
+            --teal: #18a999;
+            --light: #f3f7fa;
+            --white: #ffffff;
+            --text: #344054;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            background: var(--navy);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: white;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: var(--teal);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 17px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #5be0d0;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: linear-gradient(135deg, #172b4d, #28516c);
+            color: white;
+            text-align: center;
+            padding: 110px 10%;
+        }
+
+        .hero .intro {
+            color: #62dfcf;
+            letter-spacing: 3px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #62dfcf;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: 0 auto 25px;
+            color: #e0e9f2;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--teal);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 6px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #117e73;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid white;
+        }
+
+        /* SECTIONS */
+
+        section:not(.hero) {
+            padding: 75px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            color: var(--navy);
+            font-size: 30px;
+        }
+
+        .section-title span {
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--teal);
+            margin: 12px auto;
+            border-radius: 5px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        .about p {
+            margin-bottom: 18px;
+        }
+
+        /* FORMATION */
+
+        .education-card {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 28px;
+            border-left: 5px solid var(--teal);
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .education-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .skill {
+            background: white;
+            padding: 15px 24px;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            border-bottom: 3px solid var(--teal);
+            font-weight: 600;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .project-tag {
+            color: var(--teal);
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        /* CERTIFICATES */
+
+        .certificates {
+            background: #eaf3f4;
+        }
+
+        .certificate-card {
+            background: white;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .certificate-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .certificate-card h3 {
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .certificate-card p {
+            margin-bottom: 15px;
+        }
+
+        /* QUALITIES */
+
+        .qualities {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .qualities span {
+            background: white;
+            padding: 12px 23px;
+            border-radius: 25px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+        }
+
+        /* CV */
+
+        .cv {
+            text-align: center;
+            background: white;
+        }
+
+        .cv p {
+            margin-bottom: 18px;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 12px;
+        }
+
+        .contact a {
+            color: var(--teal);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section:not(.hero) {
+                padding: 55px 7%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+            My<span>Portfolio.</span>
+        </div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#formation">Formation</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#certifications">Certificats</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ACCUEIL -->
+
+    <section class="hero" id="accueil">
+
+        <p class="intro">
+            BIENVENUE SUR MON PORTFOLIO
+        </p>
+
+        <h1>
+            Bonjour, je suis
+            <span>Votre Nom</span>
+        </h1>
+
+        <p>
+            Étudiant(e) en commerce et marketing,
+            intéressé(e) par le marketing digital,
+            la communication et la création de contenu.
+        </p>
+
+        <p>
+            Créativité, engagement et volonté
+            d'apprendre sont au cœur de mon parcours.
+        </p>
+
+        <a href="#apropos" class="btn">
+            Découvrir mon profil
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+            Me contacter
+        </a>
+
+    </section>
+
+
+    <!-- A PROPOS -->
+
+    <section id="apropos">
+
+        <div class="section-title">
+            <h2>À propos de moi</h2>
+            <span></span>
+        </div>
+
+        <div class="about">
+
+            <p>
+                Passionné(e) par le commerce, le marketing
+                et la communication digitale, je m'intéresse
+                particulièrement à la création de contenu,
+                à la gestion des réseaux sociaux et
+                à l'identité visuelle des projets.
+            </p>
+
+            <p>
+                Mon engagement au sein du club Enactus
+                m'a permis de contribuer à des initiatives
+                marketing et de participer à des projets
+                collectifs présentés dans un cadre national.
+            </p>
+
+            <p>
+                Ces expériences m'ont permis de développer
+                ma créativité, mon esprit d'équipe,
+                mes capacités rédactionnelles et mon intérêt
+                pour la communication professionnelle.
+            </p>
+
+            <p>
+                Je souhaite continuer à développer
+                mes compétences et contribuer à des projets
+                qui associent créativité, stratégie
+                et communication.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FORMATION -->
+
+    <section id="formation">
+
+        <div class="section-title">
+            <h2>Formation académique</h2>
+            <span></span>
+        </div>
+
+        <div class="education-card">
+
+            <h3>Formation en commerce et marketing</h3>
+
+            <p>
+                FSJES AC
+            </p>
+
+            <p>
+                Formation académique dans les domaines
+                du commerce, du marketing, de la gestion
+                et du développement des compétences
+                professionnelles.
+            </p>
+
+            <p>
+                Niveau : À compléter
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPETENCES -->
+
+    <section id="competences">
+
+        <div class="section-title">
+            <h2>Mes compétences</h2>
+            <span></span>
+        </div>
+
+        <div class="skills">
+
+            <div class="skill">HTML – Bases</div>
+
+            <div class="skill">Canva</div>
+
+            <div class="skill">
+                Communication digitale
+            </div>
+
+            <div class="skill">
+                Rédaction d'articles
+            </div>
+
+            <div class="skill">
+                Création de contenu
+            </div>
+
+            <div class="skill">
+                Publications LinkedIn
+            </div>
+
+            <div class="skill">
+                Création de visuels
+            </div>
+
+            <div class="skill">
+                Travail en équipe
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJETS ET EXPERIENCES -->
+
+    <section id="projets">
+
+        <div class="section-title">
+            <h2>Projets et expériences</h2>
+            <span></span>
+        </div>
+
+        <div class="projects">
+
+            <div class="project-card">
+
+                <p class="project-tag">
+                    ENACTUS | ÉQUIPE MARKETING
+                </p>
+
+                <h3>
+                    Contribution au design de packaging
+                </h3>
+
+                <p>
+                    Participation à la création du design
+                    du packaging d'un projet développé
+                    au sein de l'équipe marketing du club Enactus.
+                </p>
+
+                <p>
+                    Ce projet a été présenté lors
+                    de la compétition nationale Enactus.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <p class="project-tag">
+                    ENACTUS FSJES AC | COMMUNICATION
+                </p>
+
+                <h3>
+                    Communication digitale et rédaction
+                </h3>
+
+                <p>
+                    Contribution à la communication
+                    du club à travers la publication
+                    de posts sur LinkedIn et la rédaction
+                    d'articles.
+                </p>
+
+                <p>
+                    Participation à la valorisation
+                    des activités et à la visibilité
+                    du club sur les réseaux sociaux.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <p class="project-tag">
+                    PROJET PERSONNEL | DIGITAL
+                </p>
+
+                <h3>
+                    Création de mon portfolio web
+                </h3>
+
+                <p>
+                    Conception de mon premier portfolio
+                    professionnel en utilisant les bases
+                    du HTML et les principes du design web.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATS -->
+
+    <section class="certificates" id="certifications">
+
+        <div class="section-title">
+            <h2>Certifications & Distinctions</h2>
+            <span></span>
+        </div>
+
+        <div class="projects">
+
+            <div class="certificate-card">
+
+                <div class="certificate-icon">
+                    🏆
+                </div>
+
+                <p class="project-tag">
+                    ENACTUS
+                </p>
+
+                <h3>
+                    Certificat de participation
+                </h3>
+
+                <p>
+                    Ajouter ici le titre exact
+                    de ton certificat et les informations
+                    relatives à ta participation.
+                </p>
+
+                <a href="certificat1.pdf"
+                   class="btn"
+                   target="_blank">
+                    Consulter le certificat
+                </a>
+
+            </div>
+
+
+            <div class="certificate-card">
+
+                <div class="certificate-icon">
+                    🎓
+                </div>
+
+                <p class="project-tag">
+                    ENACTUS
+                </p>
+
+                <h3>
+                    Deuxième certificat
+                </h3>
+
+                <p>
+                    Ajouter ici le titre exact
+                    de ton deuxième certificat,
+                    sa date et son contexte.
+                </p>
+
+                <a href="certificat2.pdf"
+                   class="btn"
+                   target="_blank">
+                    Consulter le certificat
+                </a>
+
+            </div>
+
+
+            <div class="certificate-card">
+
+                <div class="certificate-icon">
+                    ⭐
+                </div>
+
+                <p class="project-tag">
+                    ENACTUS
+                </p>
+
+                <h3>
+                    Troisième certificat
+                </h3>
+
+                <p>
+                    Ajouter ici les informations
+                    de ton troisième certificat
+                    si tu en possèdes un.
+                </p>
+
+                <a href="certificat3.pdf"
+                   class="btn"
+                   target="_blank">
+                    Consulter le certificat
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUALITES PROFESSIONNELLES -->
+
+    <section id="qualites">
+
+        <div class="section-title">
+            <h2>Mes qualités professionnelles</h2>
+            <span></span>
+        </div>
+
+        <div class="qualities">
+
+            <span>Créativité</span>
+
+            <span>Esprit d'équipe</span>
+
+            <span>Motivation</span>
+
+            <span>Organisation</span>
+
+            <span>Adaptabilité</span>
+
+            <span>Curiosité</span>
+
+            <span>Sens de la communication</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- CV -->
+
+    <section class="cv" id="cv">
+
+        <div class="section-title">
+            <h2>Mon curriculum vitae</h2>
+            <span></span>
+        </div>
+
+        <p>
+            Découvrez mon parcours académique,
+            mes expériences et mes compétences
+            à travers mon CV.
+        </p>
+
+        <a href="cv.pdf"
+           class="btn"
+           target="_blank">
+            Télécharger mon CV
+        </a>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>Contact</h2>
+            <span></span>
+        </div>
+
+        <p>
+            Vous souhaitez échanger avec moi
+            ou discuter d'une opportunité professionnelle ?
+        </p>
+
+        <p>
+            Email :
+            <a href="mailto:votreemail@example.com">
+                votreemail@example.com
+            </a>
+        </p>
+
+        <p>
+            LinkedIn :
+            <a href="https://www.linkedin.com/"
+               target="_blank">
+                Mon profil LinkedIn
+            </a>
+        </p>
+
+        <p>
+            Maroc
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 - Mon Portfolio Professionnel
+        </p>
+
+        <p>
+            Marketing | Communication | Digital
+        </p>
+
+    </footer>
+
+</body>
+</html>
