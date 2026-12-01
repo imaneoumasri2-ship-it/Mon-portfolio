@@ -212,10 +212,148 @@
 
         .project-card {
             background: white;
-            padding: 28px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.06);
             transition: 0.3s;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-body {
+            padding: 24px 28px 28px;
+        }
+
+        .project-cover {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            background: #dfe7ee;
+        }
+
+        .project-thumbs {
+            display: flex;
+            gap: 6px;
+            padding: 6px 6px 0;
+        }
+
+        .project-thumbs button,
+        .gallery-item {
+            border: none;
+            padding: 0;
+            background: none;
+            cursor: zoom-in;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .project-thumbs button {
+            flex: 1;
+        }
+
+        .project-thumbs img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .project-thumbs button:hover img,
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .project-thumbs button:focus-visible,
+        .gallery-item:focus-visible {
+            outline: 3px solid var(--teal);
+            outline-offset: 2px;
+        }
+
+        /* GALERIE */
+
+        .gallery-heading {
+            text-align: center;
+            color: var(--navy);
+            font-size: 22px;
+            margin: 60px 0 25px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 14px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            text-align: left;
+            font: inherit;
+        }
+
+        .gallery-item img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        .gallery-item span {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 30px 12px 10px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            background: linear-gradient(transparent, rgba(23,43,77,0.9));
+        }
+
+        /* LIGHTBOX */
+
+        .lightbox {
+            border: none;
+            padding: 0;
+            background: transparent;
+            max-width: 92vw;
+            max-height: 92vh;
+            margin: auto;
+        }
+
+        .lightbox::backdrop {
+            background: rgba(10, 20, 40, 0.88);
+        }
+
+        .lightbox img {
+            display: block;
+            max-width: 92vw;
+            max-height: 82vh;
+            border-radius: 8px;
+        }
+
+        .lightbox p {
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .lightbox-close {
+            position: fixed;
+            top: 18px;
+            right: 22px;
+            background: var(--teal);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 22px;
+            cursor: pointer;
         }
 
         .project-card:hover {
@@ -534,75 +672,240 @@
 
             <div class="project-card">
 
-                <p class="project-tag">
-                    ENACTUS | ÉQUIPE MARKETING
-                </p>
+                <img class="project-cover"
+                     src="images/pitch-championnat-enactus.jpg"
+                     alt="Présentation du projet lors du Enactus Championship Morocco 2025 à Casablanca"
+                     loading="lazy">
 
-                <h3>
-                    Contribution au design de packaging
-                </h3>
+                <div class="project-thumbs">
+                    <button type="button" data-lightbox="images/scene-enactus-fsjes-ain-chock.jpg" data-caption="Enactus FSJES Ain Chock sur scène">
+                        <img src="images/scene-enactus-fsjes-ain-chock.jpg" alt="Enactus FSJES Ain Chock annoncé sur scène" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/presentation-projet.jpg" data-caption="Présentation du projet devant le jury">
+                        <img src="images/presentation-projet.jpg" alt="Présentation du projet devant le jury" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/certificat-contribution.jpg" data-caption="Certificat de contribution exceptionnelle">
+                        <img src="images/certificat-contribution.jpg" alt="Certificat de contribution exceptionnelle Enactus" loading="lazy">
+                    </button>
+                </div>
 
-                <p>
-                    Participation à la création du design
-                    du packaging d'un projet développé
-                    au sein de l'équipe marketing du club Enactus.
-                </p>
+                <div class="project-body">
 
-                <p>
-                    Ce projet a été présenté lors
-                    de la compétition nationale Enactus.
-                </p>
+                    <p class="project-tag">
+                        ENACTUS | ÉQUIPE MARKETING
+                    </p>
 
-            </div>
+                    <h3>
+                        Contribution au design de packaging
+                    </h3>
 
+                    <p>
+                        Participation à la création du design
+                        du packaging d'un projet développé
+                        au sein de l'équipe marketing du club Enactus.
+                    </p>
 
-            <div class="project-card">
+                    <p>
+                        Ce projet a été présenté lors
+                        de la compétition nationale Enactus.
+                    </p>
 
-                <p class="project-tag">
-                    ENACTUS FSJES AC | COMMUNICATION
-                </p>
-
-                <h3>
-                    Communication digitale et rédaction
-                </h3>
-
-                <p>
-                    Contribution à la communication
-                    du club à travers la publication
-                    de posts sur LinkedIn et la rédaction
-                    d'articles.
-                </p>
-
-                <p>
-                    Participation à la valorisation
-                    des activités et à la visibilité
-                    du club sur les réseaux sociaux.
-                </p>
+                </div>
 
             </div>
 
 
             <div class="project-card">
 
-                <p class="project-tag">
-                    PROJET PERSONNEL | DIGITAL
-                </p>
+                <img class="project-cover"
+                     src="images/equipe-best-team-spirit.jpg"
+                     alt="L'équipe Enactus FSJES Ain Chock avec le trophée Best Team Spirit 2025"
+                     loading="lazy">
 
-                <h3>
-                    Création de mon portfolio web
-                </h3>
+                <div class="project-thumbs">
+                    <button type="button" data-lightbox="images/trophee-best-team-spirit.jpg" data-caption="Trophée Best Team Spirit 2025">
+                        <img src="images/trophee-best-team-spirit.jpg" alt="Trophée Best Team Spirit 2025" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/photo-groupe-enactus.jpg" data-caption="Photo de groupe au Sustainable Innovation Fest">
+                        <img src="images/photo-groupe-enactus.jpg" alt="Photo de groupe Enactus au Sustainable Innovation Fest" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/conference-sustainable-innovation-fest.jpg" data-caption="Conférence du Sustainable Innovation Fest">
+                        <img src="images/conference-sustainable-innovation-fest.jpg" alt="Conférence pendant le Sustainable Innovation Fest" loading="lazy">
+                    </button>
+                </div>
 
-                <p>
-                    Conception de mon premier portfolio
-                    professionnel en utilisant les bases
-                    du HTML et les principes du design web.
-                </p>
+                <div class="project-body">
+
+                    <p class="project-tag">
+                        SUSTAINABLE INNOVATION FEST 2025
+                    </p>
+
+                    <h3>
+                        Prix Best Team Spirit 2025
+                    </h3>
+
+                    <p>
+                        Participation à la compétition nationale
+                        Enactus Morocco 2025 à Casablanca avec
+                        l'équipe Enactus FSJES Ain Chock.
+                    </p>
+
+                    <p>
+                        Notre équipe a remporté le prix
+                        Best Team Spirit 2025.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <img class="project-cover"
+                     src="images/stand-enactus-roll-up.jpg"
+                     alt="Devant le roll-up Enactus FSJES Ain Chock « Acteurs du changement »"
+                     loading="lazy">
+
+                <div class="project-thumbs">
+                    <button type="button" data-lightbox="images/staff-evenement.jpg" data-caption="Membre du staff lors d'un événement">
+                        <img src="images/staff-evenement.jpg" alt="Membre du staff lors d'un événement" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/enactus-mur-partenaires.jpg" data-caption="Devant le mur des partenaires Enactus">
+                        <img src="images/enactus-mur-partenaires.jpg" alt="Devant le mur des partenaires Enactus" loading="lazy">
+                    </button>
+                    <button type="button" data-lightbox="images/visite-equipe.jpg" data-caption="Visite avec l'équipe">
+                        <img src="images/visite-equipe.jpg" alt="Visite avec l'équipe" loading="lazy">
+                    </button>
+                </div>
+
+                <div class="project-body">
+
+                    <p class="project-tag">
+                        ENACTUS FSJES AC | COMMUNICATION
+                    </p>
+
+                    <h3>
+                        Communication digitale et rédaction
+                    </h3>
+
+                    <p>
+                        Contribution à la communication
+                        du club à travers la publication
+                        de posts sur LinkedIn et la rédaction
+                        d'articles.
+                    </p>
+
+                    <p>
+                        Participation à la valorisation
+                        des activités et à la visibilité
+                        du club sur les réseaux sociaux.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-body">
+
+                    <p class="project-tag">
+                        PROJET PERSONNEL | DIGITAL
+                    </p>
+
+                    <h3>
+                        Création de mon portfolio web
+                    </h3>
+
+                    <p>
+                        Conception de mon premier portfolio
+                        professionnel en utilisant les bases
+                        du HTML et les principes du design web.
+                    </p>
+
+                </div>
 
             </div>
 
         </div>
 
+
+        <h3 class="gallery-heading">Galerie photos</h3>
+
+        <div class="gallery">
+
+            <button type="button" class="gallery-item" data-lightbox="images/pitch-championnat-enactus.jpg" data-caption="Pitch au Enactus Championship 2025">
+                <img src="images/pitch-championnat-enactus.jpg" alt="Pitch au Enactus Championship 2025" loading="lazy">
+                <span>Pitch – Championship 2025</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/equipe-best-team-spirit.jpg" data-caption="L'équipe et le trophée Best Team Spirit">
+                <img src="images/equipe-best-team-spirit.jpg" alt="L'équipe et le trophée Best Team Spirit" loading="lazy">
+                <span>Best Team Spirit 2025</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/photo-groupe-enactus.jpg" data-caption="Photo de groupe Enactus">
+                <img src="images/photo-groupe-enactus.jpg" alt="Photo de groupe Enactus" loading="lazy">
+                <span>La famille Enactus</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/presentation-projet.jpg" data-caption="Présentation du projet">
+                <img src="images/presentation-projet.jpg" alt="Présentation du projet" loading="lazy">
+                <span>Présentation du projet</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/enactus-mur-partenaires.jpg" data-caption="Head for Business, Heart for the World">
+                <img src="images/enactus-mur-partenaires.jpg" alt="Devant le mur des partenaires Enactus" loading="lazy">
+                <span>Head for Business</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/trophee-best-team-spirit.jpg" data-caption="Trophée Best Team Spirit 2025">
+                <img src="images/trophee-best-team-spirit.jpg" alt="Trophée Best Team Spirit 2025" loading="lazy">
+                <span>Le trophée</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/scene-enactus-fsjes-ain-chock.jpg" data-caption="Enactus FSJES Ain Chock sur scène">
+                <img src="images/scene-enactus-fsjes-ain-chock.jpg" alt="Enactus FSJES Ain Chock sur scène" loading="lazy">
+                <span>Sur scène</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/conference-sustainable-innovation-fest.jpg" data-caption="Conférence du Sustainable Innovation Fest">
+                <img src="images/conference-sustainable-innovation-fest.jpg" alt="Conférence du Sustainable Innovation Fest" loading="lazy">
+                <span>Conférence</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/stand-enactus-roll-up.jpg" data-caption="Acteurs du changement">
+                <img src="images/stand-enactus-roll-up.jpg" alt="Devant le roll-up Enactus FSJES Ain Chock" loading="lazy">
+                <span>Acteurs du changement</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/staff-evenement.jpg" data-caption="Membre du staff">
+                <img src="images/staff-evenement.jpg" alt="Membre du staff lors d'un événement" loading="lazy">
+                <span>Staff événement</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/visite-equipe.jpg" data-caption="Visite avec l'équipe">
+                <img src="images/visite-equipe.jpg" alt="Visite avec l'équipe" loading="lazy">
+                <span>Visite d'équipe</span>
+            </button>
+
+            <button type="button" class="gallery-item" data-lightbox="images/doubletree-casablanca.jpg" data-caption="Lieu de la compétition à Casablanca">
+                <img src="images/doubletree-casablanca.jpg" alt="Hôtel DoubleTree à Casablanca, lieu de la compétition" loading="lazy">
+                <span>Casablanca</span>
+            </button>
+
+        </div>
+
     </section>
+
+
+    <dialog class="lightbox" id="lightbox" aria-label="Aperçu de la photo">
+        <button type="button" class="lightbox-close" aria-label="Fermer">&times;</button>
+        <img src="" alt="">
+        <p></p>
+    </dialog>
 
 
     <!-- CERTIFICATS -->
@@ -810,6 +1113,28 @@
         </p>
 
     </footer>
+
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = lightbox.querySelector('img');
+        const lightboxCaption = lightbox.querySelector('p');
+
+        document.querySelectorAll('[data-lightbox]').forEach((trigger) => {
+            trigger.addEventListener('click', () => {
+                lightboxImg.src = trigger.dataset.lightbox;
+                lightboxImg.alt = trigger.dataset.caption;
+                lightboxCaption.textContent = trigger.dataset.caption;
+                lightbox.showModal();
+            });
+        });
+
+        lightbox.querySelector('.lightbox-close')
+            .addEventListener('click', () => lightbox.close());
+
+        lightbox.addEventListener('click', (event) => {
+            if (event.target === lightbox) lightbox.close();
+        });
+    </script>
 
 </body>
 </html>
