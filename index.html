@@ -8,7 +8,7 @@
     <meta name="description"
     content="Portfolio professionnel : marketing, communication digitale, projets et compétences.">
 
-    <title>Mon Portfolio | Marketing & Digital</title>
+    <title>Imane Oumasri | Portfolio Commerce, Marketing & Digital</title>
 
     <style>
 
@@ -415,10 +415,25 @@
         .certificate-photo img {
             display: block;
             width: 100%;
-            aspect-ratio: 1284 / 908;
-            object-fit: cover;
-            transition: transform 0.3s ease;
-        }
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.3s ease;
+  }
+
+  .certificates-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+
+  .certificate-card--photo {
+  display: flex;
+  flex-direction: column;
+  }
+
+  .certificate-card--photo .btn {
+  margin-top: auto;
+  align-self: center;
+  }
 
         .certificate-photo:hover img,
         .certificate-photo:focus-visible img {
@@ -517,7 +532,7 @@
     <header>
 
         <div class="logo">
-            My<span>Portfolio.</span>
+            Imane<span> Oumasri.</span>
         </div>
 
         <nav>
@@ -543,12 +558,12 @@
 
         <h1>
             Bonjour, je suis
-            <span>Votre Nom</span>
+            <span>Imane Oumasri</span>
         </h1>
 
         <p>
-            Étudiant(e) en commerce et marketing,
-            intéressé(e) par le marketing digital,
+            Diplômée d&apos;une Licence en Commerce et Marketing
+            (FSJES Ain Chock), passionnée par le marketing digital,
             la communication et la création de contenu.
         </p>
 
@@ -580,8 +595,8 @@
         <div class="about">
 
             <p>
-                Passionné(e) par le commerce, le marketing
-                et la communication digitale, je m'intéresse
+                Je m'appelle Imane Oumasri. Passionnée par le commerce,
+                le marketing et la communication digitale, je m'intéresse
                 particulièrement à la création de contenu,
                 à la gestion des réseaux sociaux et
                 à l'identité visuelle des projets.
@@ -624,10 +639,10 @@
 
         <div class="education-card">
 
-            <h3>Formation en commerce et marketing</h3>
+            <h3>Licence en Commerce et Marketing</h3>
 
             <p>
-                FSJES AC
+                Université Hassan II de Casablanca – FSJES Ain Chock
             </p>
 
             <p>
@@ -638,7 +653,7 @@
             </p>
 
             <p>
-                Niveau : À compléter
+                Diplôme obtenu en 2026 – Mention Bien
             </p>
 
         </div>
@@ -948,99 +963,169 @@
             <span></span>
         </div>
 
-        <div class="projects">
+        <div class="projects certificates-grid">
 
-            <div class="certificate-card certificate-card--photo">
+            <article class="certificate-card certificate-card--photo">
+
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/diplome-licence.jpg"
+                        data-caption="Diplôme de Licence – Commerce et Marketing – Université Hassan Ii – Fsjes Ain Chock"
+                        aria-label="Agrandir : Diplôme de Licence – Commerce et Marketing">
+                    <img src="images/diplome-licence.jpg"
+                         alt="Diplôme de Licence en Commerce et Marketing de Imane Oumasri, Université Hassan II de Casablanca"
+                         loading="lazy">
+                </button>
+
+                <p class="project-tag">UNIVERSITÉ HASSAN II – FSJES AIN CHOCK</p>
+
+                <h3>Diplôme de Licence – Commerce et Marketing</h3>
+
+                <p>Licence obtenue avec la mention « Bien », délivrée à Casablanca en août 2026.</p>
+
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/diplome-licence.jpg"
+                        data-caption="Diplôme de Licence – Commerce et Marketing – Université Hassan Ii – Fsjes Ain Chock">
+                    Consulter le diplôme
+                </button>
+
+            </article>
+
+            <article class="certificate-card certificate-card--photo">
 
                 <button type="button"
                         class="certificate-photo"
                         data-lightbox="images/certificat-contribution.jpg"
-                        data-caption="Certificat de contribution exceptionnelle – Enactus FSJES Ain Chock">
+                        data-caption="Certificat de contribution exceptionnelle – Enactus Fsjes Ain Chock"
+                        aria-label="Agrandir : Certificat de contribution exceptionnelle">
                     <img src="images/certificat-contribution.jpg"
-                         alt="Certificat de contribution exceptionnelle décerné à Imane Omasri par Enactus FSJES Ain Chock"
+                         alt="Certificat de contribution exceptionnelle décerné à Imane Oumasri par Enactus FSJES Ain Chock"
                          loading="lazy">
                 </button>
 
-                <p class="project-tag">
-                    ENACTUS FSJES AIN CHOCK
-                </p>
+                <p class="project-tag">ENACTUS FSJES AIN CHOCK</p>
 
-                <h3>
-                    Certificat de contribution exceptionnelle
-                </h3>
+                <h3>Certificat de contribution exceptionnelle</h3>
 
-                <p>
-                    Décerné pour ma participation active lors des sorties
-                    terrain et ma contribution à l'élaboration du projet
-                    et du pitch.
-                </p>
+                <p>Décerné pour ma participation active lors des sorties terrain et ma contribution à l’élaboration du projet et du pitch.</p>
 
                 <button type="button"
                         class="btn"
                         data-lightbox="images/certificat-contribution.jpg"
-                        data-caption="Certificat de contribution exceptionnelle – Enactus FSJES Ain Chock">
+                        data-caption="Certificat de contribution exceptionnelle – Enactus Fsjes Ain Chock">
                     Consulter le certificat
                 </button>
 
-            </div>
+            </article>
 
+            <article class="certificate-card certificate-card--photo">
 
-            <div class="certificate-card">
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/attestation-botischool.jpg"
+                        data-caption="Attestation de stage – Boti School – Digital Enablers"
+                        aria-label="Agrandir : Attestation de stage">
+                    <img src="images/attestation-botischool.jpg"
+                         alt="Attestation de stage de Imane Oumasri chez Boti School"
+                         loading="lazy">
+                </button>
 
-                <div class="certificate-icon">
-                    🎓
-                </div>
+                <p class="project-tag">BOTI SCHOOL – DIGITAL ENABLERS</p>
 
-                <p class="project-tag">
-                    ENACTUS
-                </p>
+                <h3>Attestation de stage</h3>
 
-                <h3>
-                    Deuxième certificat
-                </h3>
+                <p>Stage pratique effectué du 06/07/2026 au 31/07/2026 au sein de Boti Education, Casablanca.</p>
 
-                <p>
-                    Ajouter ici le titre exact
-                    de ton deuxième certificat,
-                    sa date et son contexte.
-                </p>
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/attestation-botischool.jpg"
+                        data-caption="Attestation de stage – Boti School – Digital Enablers">
+                    Consulter l’attestation
+                </button>
 
-                <a href="certificat2.pdf"
-                   class="btn"
-                   target="_blank">
+            </article>
+
+            <article class="certificate-card certificate-card--photo">
+
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/attestation-maroc-audit.jpg"
+                        data-caption="Attestation de stage – Expertise comptable – Maroc Audit Invest"
+                        aria-label="Agrandir : Attestation de stage – Expertise comptable">
+                    <img src="images/attestation-maroc-audit.jpg"
+                         alt="Attestation de stage de Imane Oumasri chez Maroc Audit Invest"
+                         loading="lazy">
+                </button>
+
+                <p class="project-tag">MAROC AUDIT INVEST</p>
+
+                <h3>Attestation de stage – Expertise comptable</h3>
+
+                <p>Stage professionnel réalisé en septembre 2025 au sein du département Expertise comptable.</p>
+
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/attestation-maroc-audit.jpg"
+                        data-caption="Attestation de stage – Expertise comptable – Maroc Audit Invest">
+                    Consulter l’attestation
+                </button>
+
+            </article>
+
+            <article class="certificate-card certificate-card--photo">
+
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/certificat-tectra.jpg"
+                        data-caption="Certificat de travail – Chargée d’assistance – Tectra – Wafa Ima Assistance"
+                        aria-label="Agrandir : Certificat de travail – Chargée d’assistance">
+                    <img src="images/certificat-tectra.jpg"
+                         alt="Certificat de travail de Imane Oumasri délivré par Tectra"
+                         loading="lazy">
+                </button>
+
+                <p class="project-tag">TECTRA – WAFA IMA ASSISTANCE</p>
+
+                <h3>Certificat de travail – Chargée d’assistance</h3>
+
+                <p>Chargée d’assistance détachée chez Wafa IMA Assistance du 07/04/2025 au 25/07/2025.</p>
+
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/certificat-tectra.jpg"
+                        data-caption="Certificat de travail – Chargée d’assistance – Tectra – Wafa Ima Assistance">
                     Consulter le certificat
-                </a>
+                </button>
 
-            </div>
+            </article>
 
+            <article class="certificate-card certificate-card--photo">
 
-            <div class="certificate-card">
+                <button type="button"
+                        class="certificate-photo"
+                        data-lightbox="images/certificat-wafa-ima.jpg"
+                        data-caption="Certificat de travail – Chargée d’assistance saisonnière – Wafa Ima Assistance"
+                        aria-label="Agrandir : Certificat de travail – Chargée d’assistance saisonnière">
+                    <img src="images/certificat-wafa-ima.jpg"
+                         alt="Certificat de travail de Imane Oumasri délivré par Wafa IMA Assistance"
+                         loading="lazy">
+                </button>
 
-                <div class="certificate-icon">
-                    ⭐
-                </div>
+                <p class="project-tag">WAFA IMA ASSISTANCE</p>
 
-                <p class="project-tag">
-                    ENACTUS
-                </p>
+                <h3>Certificat de travail – Chargée d’assistance saisonnière</h3>
 
-                <h3>
-                    Troisième certificat
-                </h3>
+                <p>Rattachée à la Direction des Opérations et Réseau du 03/06/2024 au 30/09/2024.</p>
 
-                <p>
-                    Ajouter ici les informations
-                    de ton troisième certificat
-                    si tu en possèdes un.
-                </p>
-
-                <a href="certificat3.pdf"
-                   class="btn"
-                   target="_blank">
+                <button type="button"
+                        class="btn"
+                        data-lightbox="images/certificat-wafa-ima.jpg"
+                        data-caption="Certificat de travail – Chargée d’assistance saisonnière – Wafa Ima Assistance">
                     Consulter le certificat
-                </a>
+                </button>
 
-            </div>
+            </article>
 
         </div>
 
